@@ -10,3 +10,10 @@ Instructions for downloading:
    7a. It is possible you get a warning about running executables
    7b. if you do click More Info and click Run Anyway 
    7c. (keep in mind, you are saying you trust this .exe)
+
+Note: If you see the following error, you will want to download the runtime for .NET 6:
+
+![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
+
+
+
