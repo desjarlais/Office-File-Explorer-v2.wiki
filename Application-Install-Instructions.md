@@ -24,5 +24,5 @@ Note:  (setup.exe will only work for Windows, so this is a standalone executable
 3. Open a command prompt and change the path to the folder from Step 1
 4. type the command "dotnet "Office.File.Explorer.dll"" without the outer quotation marks
 
-
+![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/commandprompt.jpg)
 
