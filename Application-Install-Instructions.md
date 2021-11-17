@@ -22,7 +22,7 @@ Note:  (setup.exe will only work for Windows, so this is a standalone executable
 1. Download the file "Office.File.Explorerv2.0.1.xx.zip" and extract the contents to a folder on your hard drive
 2. Download and install the .NET 6 runtime for your particular OS from here https://dotnet.microsoft.com/download/dotnet/6.0
 3. Open a command prompt and change the path to the folder from Step 1
-4. type the command "dotnet Office.File.Explorer.dll"
+4. type the command "dotnet "Office.File.Explorer.dll"" without the outer quotation marks
 
 
 
