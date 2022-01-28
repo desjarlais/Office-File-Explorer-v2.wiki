@@ -1,4 +1,4 @@
-Windows - Instructions for downloading:
+# Windows - Instructions for downloading:
 
 1. Download the file "Office.File.Explorer.zip" to your local hard drive
 2. Right-click on the .zip file once it has finished downloading and click on Properties
@@ -17,7 +17,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
 
-MacOS/Linux Instructions
+# MacOS/Linux Instructions
 
 1. Download the file "Office.File.Explorerv2.0.1.xx.zip" and extract the contents to a folder on your hard drive
 2. Download and install the .NET 6 runtime for your particular OS from here https://dotnet.microsoft.com/download/dotnet/6.0
