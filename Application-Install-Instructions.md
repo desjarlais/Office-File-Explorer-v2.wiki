@@ -25,7 +25,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/runtimeinstall.jpg)
 
 3. Open a command prompt and change the path to the folder from Step 1
-4. type the command "dotnet "Office.File.Explorer.dll"" without the outer quotation marks
+4. type the command "dotnet "Office.File.Explorer.dll"" without the outer quotation marks (example below)
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/commandprompt.jpg)
 
