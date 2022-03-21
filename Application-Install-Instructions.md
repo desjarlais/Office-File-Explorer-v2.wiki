@@ -1,6 +1,6 @@
 ### Windows - Instructions for downloading:
 
-1. Download the file "Office.File.Explorer.zip" to your local hard drive
+1. Download the file "Office.File.Explorer-v2.0.1.xx.zip" to your local hard drive
 2. Right-click on the .zip file once it has finished downloading and click on Properties
 3. In the General tab, click on the "Unblock" check box
 4. Click Ok
