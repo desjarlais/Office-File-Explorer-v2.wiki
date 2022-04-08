@@ -1,5 +1,7 @@
 ### Windows - Instructions for downloading:
 
+If you don't mind installing the .NET Runtime or you have it installed, you can use these instructions:
+
 1. Download the file "Office.File.Explorer-v2.0.1.xx.zip" to your local hard drive
 2. Right-click on the .zip file once it has finished downloading and click on Properties
 3. In the General tab, click on the "Unblock" check box
@@ -11,11 +13,13 @@
    7b. if you do click More Info and click Run Anyway 
    7c. (keep in mind, you are saying you trust this .exe)
 
-Note: If you see the following error, you will want to download the runtime for .NET 6:
+NOTE: If you see the following error, you will want to download the runtime for .NET 6:
 
 https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
+
+NOTE: If you don't want to install the .NET runtime, use the download link that says Standalone, this is a regular .exe with all the files needed from .net in the folder already, so there is no installing needed, just run the executable.
 
 ### MacOS/Linux Instructions
 
