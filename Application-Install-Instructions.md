@@ -1,6 +1,8 @@
 ### Windows - Instructions for downloading:
 
-If you don't mind installing the .NET Runtime or you have it installed, you can use these instructions:
+NOTE: If you don't want to install the .NET runtime, use the download link that says "standalone", this is a regular .exe with all the files needed from .NET in the folder already, so there is no installing needed, just run the executable.
+
+If you don't mind installing the .NET Runtime or you have it installed already, you can use these instructions:
 
 1. Download the file "Office.File.Explorer-v2.0.1.xx.zip" to your local hard drive
 2. Right-click on the .zip file once it has finished downloading and click on Properties
@@ -18,8 +20,6 @@ NOTE: If you see the following error, you will want to download the runtime for 
 https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
-
-NOTE: If you don't want to install the .NET runtime, use the download link that says "standalone", this is a regular .exe with all the files needed from .NET in the folder already, so there is no installing needed, just run the executable.
 
 ### MacOS/Linux Instructions
 
