@@ -30,7 +30,7 @@ If you would like to use a fully portable version of the application, download t
 ### ClickOnce / Automatic Updates
 If you would like to have a setup/install type experience, you can use the following instructions to get the installer which should allow updates to be pushed automatically to the application.
 
-[Click Here](https://desjarlais.github.io/PublishedApps/ofe/Publish.html) for ClickOnce AutoUpdate Version
+[Click Here](https://desjarlais.github.io/PublishedApps/OFE/Publish.html) for ClickOnce AutoUpdate Version
 
 * To install ClickOnce AutoUpdate, click on the Install link and then click the Install button
 * This will download a file called "setup.exe" and you will likely get prompted, correctly about this potentially being a dangerous download
