@@ -1,5 +1,8 @@
 # Windows - Instructions for downloading:
 
+### .NET Runtime Installed
+If you already have the .net runtime installed or you don't mind installing the runtime on your machine, use the following instructions.
+
 NOTE: If you don't want to install the .NET runtime, use the download link that says "standalone", this is a regular .exe with all the files needed from .NET in the folder already, so there is no installing needed, just run the executable.
 
 If you don't mind installing the .NET Runtime or you have it installed already, you can use these instructions:
@@ -20,6 +23,11 @@ NOTE: If you see the following error, you will want to download the runtime for 
 https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
+
+### Portable
+If you would like to use a fully portable version of the application, download the file "Office-File-Explorer.zip". This has everything needed for the application as well as all of the .net runtime included in the .exe.
+
+### ClickOnce / Automatic Updates
 
 # MacOS/Linux Instructions
 
