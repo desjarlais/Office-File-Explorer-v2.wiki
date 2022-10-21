@@ -1,4 +1,4 @@
-### Windows - Instructions for downloading:
+# Windows - Instructions for downloading:
 
 NOTE: If you don't want to install the .NET runtime, use the download link that says "standalone", this is a regular .exe with all the files needed from .NET in the folder already, so there is no installing needed, just run the executable.
 
@@ -21,7 +21,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
 
-### MacOS/Linux Instructions
+# MacOS/Linux Instructions
 
 1. Download the file "Office.File.Explorerv2.0.1.xx.zip" and extract the contents to a folder on your hard drive
 2. Download and install the .NET 6.0.x runtime for your particular OS from here https://dotnet.microsoft.com/download/dotnet/6.0
