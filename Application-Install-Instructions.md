@@ -28,7 +28,16 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 If you would like to use a fully portable version of the application, download the file "Office-File-Explorer.zip". This has everything needed for the application as well as all of the .net runtime included in the .exe.
 
 ### ClickOnce / Automatic Updates
+If you would like to have a setup/install type experience, you can use the following instructions to get the installer which should allow updates to be pushed automatically to the application.
 
+[Click Here](https://desjarlais.github.io/PublishedApps/NotepadLight/Publish.html) for ClickOnce AutoUpdate Version
+
+To install ClickOnce AutoUpdate, click on the Install link and then click the Install button
+This will download a file called "setup.exe" and you will likely get prompted, correctly about this potentially being a dangerous download
+Depending on your browser, you will need to decide whether to keep / download the file
+Once the file is downloaded, you can run "setup.exe" and it will install the .Net Runtime if it does not exist
+Then it will install the application
+With this version, once updates are made to the application, the app should notice the changes and prompt you to download and install the new changes.
 # MacOS/Linux Instructions
 
 1. Download the file "Office.File.Explorerv2.0.1.xx.zip" and extract the contents to a folder on your hard drive
