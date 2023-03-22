@@ -14,37 +14,27 @@ Bookmarks can't exist inside a plain text content control, removes those if foun
 Missing bookmark tags in content control. Similar to 1, but checks inside a content control.
 
 ## Fix Revisions
-<Placeholder>
 
 ## Fix Endnotes
-<Placeholder>
 
 ## Fix List Templates
-<Placeholder>
 
 ## Fix Comments
 This checks for orphaned comment references. Sometimes, there is a reference to a comment in the document, but the comment it points to is no longer in the document. This will delete the orphan comment reference.
 
 ## Fix List Styles
-<Placeholder>
 
 ## Fix Corrupt Zip Item
-<Placeholder>
 
 ## Fix Comment Hyperlinks
-<Placeholder>
 
 ## Fix Content Controls
-<Placeholder>
 
 ## Fix Corrupt Match Equations
-<Placeholder>
 
 ## Fix Corrupt Tables
-<Placeholder>
 
 ## Fix Hyperlinks
-<Placeholder>
 
 ## Fix Corrupt Table Cells
 Runs multiple corrupt table cell scenarios:
