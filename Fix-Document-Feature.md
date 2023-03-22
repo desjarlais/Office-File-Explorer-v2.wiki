@@ -2,7 +2,6 @@ There are scenarios with Word documents where users will try to open the file an
 
 ![image](https://github.com/desjarlais/desjarlais.github.io/blob/17265a94f9c0cc450c3ac8a35823e12e6476e46e/img/WordUnreadableContentError.jpg)
 
-
 The idea for this feature is to scan the document and check for sequences of known corruptions in a file.  Once it finds a particular sequence of bad xml, it will modify that particular sequence to the correct xml sequence so the file will be able to open in Word without the error.  The following checks can be made on a file for known corruptions:
 
 # Word
@@ -15,27 +14,37 @@ Bookmarks can't exist inside a plain text content control, removes those if foun
 Missing bookmark tags in content control. Similar to 1, but checks inside a content control.
 
 ## Fix Revisions
+<Placeholder>
 
 ## Fix Endnotes
+<Placeholder>
 
 ## Fix List Templates
+<Placeholder>
 
 ## Fix Comments
 This checks for orphaned comment references. Sometimes, there is a reference to a comment in the document, but the comment it points to is no longer in the document. This will delete the orphan comment reference.
 
 ## Fix List Styles
+<Placeholder>
 
 ## Fix Corrupt Zip Item
+<Placeholder>
 
 ## Fix Comment Hyperlinks
+<Placeholder>
 
 ## Fix Content Controls
+<Placeholder>
 
 ## Fix Corrupt Match Equations
+<Placeholder>
 
 ## Fix Corrupt Tables
+<Placeholder>
 
 ## Fix Hyperlinks
+<Placeholder>
 
 ## Fix Corrupt Table Cells
 Runs multiple corrupt table cell scenarios:
