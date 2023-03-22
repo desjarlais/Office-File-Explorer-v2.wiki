@@ -1,1 +1,57 @@
-There are scenarios with Word documents where users will try to open the file and they will get an error, typically it will say "Word found unreadable content..." and it will not open in the Word application.  The idea for this feature is to scan the document and check for sequences of known corruptions in a file.  Once it finds a particular sequence of bad xml, it will modify that particular sequence to the correct xml sequence so the file will be able to open in Word without the error.
+There are scenarios with Word documents where users will try to open the file and they will get an error, typically it will say "Word found unreadable content..." and it will not open in the Word application.  
+
+![image](https://github.com/desjarlais/desjarlais.github.io/blob/17265a94f9c0cc450c3ac8a35823e12e6476e46e/img/WordUnreadableContentError.jpg)
+
+
+The idea for this feature is to scan the document and check for sequences of known corruptions in a file.  Once it finds a particular sequence of bad xml, it will modify that particular sequence to the correct xml sequence so the file will be able to open in Word without the error.  The following checks can be made on a file for known corruptions:
+
+# Word
+
+## Fix Bookmarks
+Runs multiple corrupt bookmark scenarios on each file. The following scenarios are checked and corrected if found:
+
+Missing bookmark tags. Bookmarks need a Start and End tag, this checks for scenarios where one of these is missing. The bookmark is removed, I don't know of a way to know where the missing tag would be located. It can technically be almost anywhere in a file, so removing seems the safest option.
+Bookmarks can't exist inside a plain text content control, removes those if found
+Missing bookmark tags in content control. Similar to 1, but checks inside a content control.
+
+## Fix Revisions
+
+## Fix Endnotes
+
+## Fix List Templates
+
+## Fix Comments
+This checks for orphaned comment references. Sometimes, there is a reference to a comment in the document, but the comment it points to is no longer in the document. This will delete the orphan comment reference.
+
+## Fix List Styles
+
+## Fix Corrupt Zip Item
+
+## Fix Comment Hyperlinks
+
+## Fix Content Controls
+
+## Fix Corrupt Match Equations
+
+## Fix Corrupt Tables
+
+## Fix Hyperlinks
+
+## Fix Corrupt Table Cells
+Runs multiple corrupt table cell scenarios:
+
+If the table cell is missing a paragraph tag, it is corrupt and this checks for that and adds a generic paragraph tag to the cell
+There are times when a table cell has the gridSpan element set to a number larger than the number of columns, which causes Word to essentially create those columns during render which can create a lot of white space that might not be intentional. This sets the value back to 1.
+
+# PowerPoint
+
+## Fix Notes Page Size
+There are times when Notes pages have the placeholders moved off the physical page, this will reset each value back to the defaults.
+
+## Fix Notes Page Size (Custom)
+There are times when Notes pages have the placeholders moved off the physical page, this will reset each value back to the defaults.  The difference here though is you can specify and existing PowerPoint file to use as the values to change placeholder value to, instead of using defaults.
+
+# Excel
+
+## Remove Strict Format
+Removes the "Strict" marker on Excel (.xlsx) files.
