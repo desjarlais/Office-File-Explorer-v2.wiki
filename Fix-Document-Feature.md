@@ -18,6 +18,7 @@ Missing bookmark tags in content control. Similar to 1, but checks inside a cont
 ## Fix Endnotes
 
 ## Fix List Templates
+This is not necessarily corruption, but there is a known issue where the List Templates created by Word can build up in the document over time and become orphaned.  Each time you apply a bulleted list for example, a new List Template is created and if you delete the bulleted list, the List Template stays in the file.  This will remove any orphaned List Templates.
 
 ## Fix Comments
 This checks for orphaned comment references. Sometimes, there is a reference to a comment in the document, but the comment it points to is no longer in the document. This will delete the orphan comment reference.
