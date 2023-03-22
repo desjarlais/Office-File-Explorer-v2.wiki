@@ -38,8 +38,11 @@ There are times when a delete revision will have a non-revision Text tag, it nee
 
 ## Delete RequestStatus (Word, Excel, PowerPoint)
 Removes a "RequestStatus" node from the SharePoint "documentManagement" custom xml file.
+
 ## Change Theme (Word, Excel, PowerPoint) - Change the Office Theme for files.
-## Update Quick Part Namespaces (Word) - Known issue where content controls have a mismatch guid for the document library, typically this is a SP migration scenario or a move to a new document library which changes the server side guid.
+
+## Update Quick Part Namespaces (Word)
+Known issue where content controls have a mismatch guid for the document library, typically this is a SP migration scenario or a move to a new document library which changes the server side guid.
 
 ## Fix Corrupt Hyperlinks (Excel)
 There is a scenario where files from OpenText appear to be damaged and the url is some temp file path
