@@ -1,1 +1,1 @@
-Placeholder.
+This is for an old corrupt scenario from Word 2010.  It has since been fixed, but there are still times when unpatched Word 2010 machines are still being used and those machines will potentially run into this scenario and this should fix those files.  
