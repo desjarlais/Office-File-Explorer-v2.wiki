@@ -43,6 +43,9 @@ Runs multiple corrupt table cell scenarios:
 If the table cell is missing a paragraph tag, it is corrupt and this checks for that and adds a generic paragraph tag to the cell
 There are times when a table cell has the gridSpan element set to a number larger than the number of columns, which causes Word to essentially create those columns during render which can create a lot of white space that might not be intentional. This sets the value back to 1.
 
+## Fix Textboxes
+Some textboxes get duplicated throughout a file in such a way that the textbox id is the same.  This can cause a subsequent error when a save is attempted in the document because the id's should be unique.  This will check the textboxes for duplicate id's and create a new id value to fix those objects.
+
 # PowerPoint
 
 ## Fix Notes Page Size
