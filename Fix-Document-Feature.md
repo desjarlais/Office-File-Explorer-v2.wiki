@@ -31,7 +31,7 @@ This checks for orphaned comment references. Sometimes, there is a reference to 
 
 ## Fix Content Controls
 
-## Fix Corrupt Match Equations
+## Fix Corrupt Math Equations
 
 ## Fix Corrupt Tables
 
