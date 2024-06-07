@@ -14,10 +14,12 @@ Bookmarks can't exist inside a plain text content control, removes those if foun
 Missing bookmark tags in content control. Similar to 1, but checks inside a content control.
 
 ## Fix Revisions
+There are times when a revision will have a Text tag inside a DeletedRun tag, which is not allowed.  This will check for the scenario and replace the "Text" tag with the correct "DeletedText" tag.
 
 ## Fix Comment Field Codes
 
 ## Fix Endnotes
+There are times when endnotes contains thousands of individual endnotes, which is not a problem per se, but can cause some perf issues.  This checks for that scenario, using a generic 1000 count and if there are more than 1000 runs in the endnotes, delete all but the first one.
 
 ## Fix List Templates
 This is not necessarily corruption, but there is a known issue where the List Templates created by Word can build up in the document over time and become orphaned.  Each time you apply a bulleted list for example, a new List Template is created and if you delete the bulleted list, the List Template stays in the file.  This will remove any orphaned List Templates.
@@ -31,15 +33,18 @@ There are times when list level number styles have "Normal" style applied (typic
 ## Fix Corrupt Zip Item
 
 ## Fix Comment Hyperlinks
-There are times when a hyperlink will have a field code end tag inside it, but no begin tag, which is not allowed.  This checks for the scenario and moves the hyperlink above the field code.
+There are times when @mention styles in comments are corrupted and missing the middle field code tag.  This will check for that condition and add it back in.
 
 ## Fix Content Controls
+There are times when a plain text content control is nested within another content control, which is not allowed.  This looks for those plain text controls and removes them.
 
 ## Fix Corrupt Math Equations
+There is a scenario where accents are added to the subscript node, not oMath.  Accent is not allowed in subscript elements, so this will check for the scenario and delete it.
 
 ## Fix Corrupt Tables
 
 ## Fix Hyperlinks
+There are times when a hyperlink will have a field code end tag inside it, but no begin tag, which is not allowed.  This checks for the scenario and moves the hyperlink above the field code.
 
 ## Fix Corrupt Table Cells
 Runs multiple corrupt table cell scenarios:
