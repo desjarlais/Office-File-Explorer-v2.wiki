@@ -15,6 +15,8 @@ Missing bookmark tags in content control. Similar to 1, but checks inside a cont
 
 ## Fix Revisions
 
+## Fix Comment Field Codes
+
 ## Fix Endnotes
 
 ## Fix List Templates
@@ -24,10 +26,12 @@ This is not necessarily corruption, but there is a known issue where the List Te
 This checks for orphaned comment references. Sometimes, there is a reference to a comment in the document, but the comment it points to is no longer in the document. This will delete the orphan comment reference.
 
 ## Fix List Styles
+There are times when list level number styles have "Normal" style applied (typically only levels 1-3 have this incorrect name applied), instead of the actual list level style name.  This checks for numbering that has "Normal" applied and applies a default based on the indent level.  So a level 1 paragraph list style name of "Normal" will become "ListBullet".  Level 2 will become "ListBullet2" and Level 3 will become "ListBullet3".
 
 ## Fix Corrupt Zip Item
 
 ## Fix Comment Hyperlinks
+There are times when a hyperlink will have a field code end tag inside it, but no begin tag, which is not allowed.  This checks for the scenario and moves the hyperlink above the field code.
 
 ## Fix Content Controls
 
