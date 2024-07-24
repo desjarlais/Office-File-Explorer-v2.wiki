@@ -67,3 +67,9 @@ There are times when Notes pages have the placeholders moved off the physical pa
 
 ## Remove Strict Format
 Removes the "Strict" marker on Excel (.xlsx) files.
+
+## Fix Comment Notes
+There are times when Comment Notes are really large and this reduces those notes to a much smaller size to reduce hangs in Excel when coauthoring the files.
+
+## Fix Corrupt Vml Drawings
+There are times when Vml Drawings have incomplete data written into the x:ClientData object, this fix checks for these incomplete objects and removes them.
