@@ -25,7 +25,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
 
 ### Portable
-If you would like to use a fully portable version of the application, download the file "Office-File-Explorer.exe". This has everything needed for the application as well as all of the .net runtime included in the .exe.
+If you would like to use a fully portable version of the application, download the file "Office File Explorer - Standalone.zip". This has everything needed for the application as well as all of the .net runtime included in the .exe.  There is one extra dependency which is why there is a "runtimes" folder included in the zip, so you will need to extract that folder and leave it in the same location as the .exe.
 
 ### ClickOnce / Automatic Updates
 If you would like to have a setup/install type experience, you can use the following instructions to get the installer which should allow updates to be pushed automatically to the application.
