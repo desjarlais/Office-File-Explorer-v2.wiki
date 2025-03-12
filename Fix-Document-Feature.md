@@ -38,6 +38,9 @@ There are times when @mention styles in comments are corrupted and missing the m
 ## Fix Content Controls
 There are times when a plain text content control is nested within another content control, which is not allowed.  This looks for those plain text controls and removes them.
 
+## Fix Comment Range
+There are times when a comment/comment reference is inside a plain text content control, which is not allowed.  This fix will move that comment reference to before the content control instead of inside it.
+
 ## Fix Corrupt Math Equations
 There is a scenario where accents are added to the subscript node, not oMath.  Accent is not allowed in subscript elements, so this will check for the scenario and delete it.
 
