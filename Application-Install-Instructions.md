@@ -20,7 +20,7 @@ If you don't mind installing the .NET Runtime or you have it installed already, 
 
 NOTE: If you see the following error, you will want to download the runtime for .NET 6:
 
-https://dotnet.microsoft.com/download/dotnet/6.0
+https://dotnet.microsoft.com/download/dotnet/8.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
 
