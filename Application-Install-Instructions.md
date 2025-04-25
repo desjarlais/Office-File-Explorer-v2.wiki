@@ -18,7 +18,7 @@ If you don't mind installing the .NET Runtime or you have it installed already, 
    7b. if you do click More Info and click Run Anyway 
    7c. (keep in mind, you are saying you trust this .exe)
 
-NOTE: If you see the following error, you will want to download the runtime for .NET 6:
+NOTE: If you see the following error, you will want to download the runtime for .NET 8:
 
 https://dotnet.microsoft.com/download/dotnet/8.0
 
