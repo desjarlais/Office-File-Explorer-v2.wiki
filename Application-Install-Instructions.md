@@ -1,31 +1,18 @@
 # Windows - Instructions for downloading:
 
-### .NET Runtime Installed
-If you already have the .net runtime installed or you don't mind installing the runtime on your machine, use the following instructions.
+There are two versions of the tool you can use:
 
-NOTE: If you don't want to install the .NET runtime, use the download link that says "standalone", this is a regular .exe with all the files needed from .NET in the folder already, so there is no installing needed, just run the executable.
+## Standalone / Portable
+This version is located in the "Office File Explorer - Standalone.zip" download.  You only need to extract the contents of the zip file and run the .exe.  This is not a digitally signed executable, so you will need to use the Run Anyway option in Windows to allow the tool to run.
 
-If you don't mind installing the .NET Runtime or you have it installed already, you can use these instructions:
+## Installer
+If you use the installer file (Office File Explorer Setup.msi), this will install the application to your Program Files 
 
-1. Download the file "Office.File.Explorer-v2.0.1.xx.zip" to your local hard drive
-2. Right-click on the .zip file once it has finished downloading and click on Properties
-3. In the General tab, click on the "Unblock" check box
-4. Click Ok
-5. Create a new folder called "Office File Explorer"
-6. Open the .zip file and extract the contents into the folder created from step 5
-7. Double-click on the .exe
-   7a. It is possible you get a warning about running executables
-   7b. if you do click More Info and click Run Anyway 
-   7c. (keep in mind, you are saying you trust this .exe)
-
-NOTE: If you see the following error, you will want to download the runtime for .NET 8:
+NOTE: If you see the following error, you will need to download the runtime for .NET 8:
 
 https://dotnet.microsoft.com/download/dotnet/8.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
-
-### Portable / Standalone
-If you would like to use a fully portable version of the application, download the file "Office File Explorer - Standalone.zip". This has everything needed for the application as well as all of the .net runtime included in the .exe.  There are two extra dependencies which is why there is a "runtimes" folder and "schemas" folder included in the zip, so you will need to extract that folder and leave it in the same location as the .exe.
 
 # MacOS/Linux Instructions
 
